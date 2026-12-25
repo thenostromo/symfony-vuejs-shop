@@ -3,6 +3,6 @@ hwi_oauth:
   resource_owners:
     google_auth:
       type: google
-      client_id: handy-cathode-289717
-      client_secret: AIzaSyD_qtDZWKUyqJGo_lL-dkDvViuDqHVo4iA
+      client_id: '%env(OAUTH_GOOGLE_CLIENT_ID)%'
+      client_secret: '%env(OAUTH_GOOGLE_CLIENT_SECRET)%'
       scope: "email profile"
